@@ -1,0 +1,9 @@
+table,split,round,weight,local,share,specialist,full
+1,validation,3,publication,2.09,6.19,7.51,6.19
+1,test,3,publication,3.91,8.84,8.43,8.84
+1,validation,10,publication,19.03,22.99,23.18,22.69
+1,test,10,publication,20.05,23.23,22.36,23.37
+S2,validation,10,publication,19.03,22.99,23.18,22.69
+S2,test,10,publication,20.05,23.23,22.36,23.37
+S2,validation,10,screen,25.57,30.46,31.13,30.07
+S2,test,10,screen,20.26,23.40,23.17,23.54

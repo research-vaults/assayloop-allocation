@@ -1,0 +1,17 @@
+split,round,left,right,estimate,lower95,upper95
+validation,3,share,local,4.10,2.33,6.15
+validation,3,specialist,local,5.42,2.92,8.19
+validation,3,share,specialist,-1.32,-2.41,-0.37
+test,3,share,local,4.93,2.33,7.90
+test,3,specialist,local,4.52,1.43,8.13
+test,3,share,specialist,0.41,-0.41,1.21
+validation,10,share,local,3.95,1.92,6.07
+validation,10,specialist,local,4.14,1.68,6.75
+validation,10,share,specialist,-0.19,-1.19,0.93
+validation,10,full,share,-0.29,-0.70,0.08
+validation,10,full,specialist,-0.48,-1.49,0.58
+test,10,share,local,3.17,1.60,4.85
+test,10,specialist,local,2.31,0.28,4.39
+test,10,share,specialist,0.87,-0.51,2.33
+test,10,full,share,0.15,-0.21,0.59
+test,10,full,specialist,1.01,-0.43,2.57
